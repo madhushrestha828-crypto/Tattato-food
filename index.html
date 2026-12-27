@@ -3,32 +3,224 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>तात्तातो फुड डेलिभरी सर्भिस</title>
+  <title>तात्तातो फुड डेलिभरी सर्भिस | Tattato Food</title>
   <style>
-    body { font-family: sans-serif; margin: 0; background: #fff8f3; color: #222; }
-    header { background: #c62828; color: #fff; padding: 24px 16px; text-align: center; }
-    .container { max-width: 720px; margin: 20px auto; padding: 0 16px; }
-    .card { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
-    .item { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #eee; }
-    .item:last-child { border-bottom: none; }
-    .btn { display: inline-block; background: #2e7d32; color: #fff; text-decoration: none; padding: 12px 18px; border-radius: 8px; font-weight: bold; }
+    :root {
+      --red: #c62828;
+      --red-dark: #8e0000;
+      --green: #1b8e3e;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--red), var(--red-dark));
+      color: #fff;
+      padding: 28px 18px;
+      text-align: center;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 1.85rem; }
+    .hero p { margin: 0 0 14px; opacity: 0.95; }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .btn-call { background: var(--green); color: #fff; }
+    .btn-wa { background: #fff; color: var(--red-dark); }
+    .container {
+      max-width: 820px;
+      margin: -18px auto 32px;
+      padding: 0 14px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      margin-bottom: 16px;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .controls input {
+      flex: 1 1 200px;
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    .chip {
+      border: 1px solid var(--border);
+      background: #fff;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .chip.active {
+      background: var(--red);
+      color: #fff;
+      border-color: var(--red);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .menu-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .menu-table th, .menu-table td {
+      padding: 10px 6px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    .menu-table td:last-child {
+      text-align: right;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .cat-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      color: var(--muted);
+      background: #f3f4f6;
+      padding: 2px 7px;
+      border-radius: 6px;
+      margin-left: 6px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .info-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      background: #fafafa;
+    }
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 12px 16px 28px;
+    }
   </style>
 </head>
 <body>
-  <header>
+  <header class="hero">
     <h1>तात्तातो फुड डेलिभरी सर्भिस</h1>
-    <p>कोटेश्वर ३२, काठमाडौँ • फोन: ९८४१६३२२३५</p>
-    <a class="btn" href="tel:9841632235">अहिले कल गर्नुहोस्</a>
-  </header>
-  <div class="container">
-    <div class="card">
-      <h2>हाम्रो मेनु</h2>
-      <div class="item"><span>चिकेन काठी रोल</span><strong>रु. २२०</strong></div>
-      <div class="item"><span>पिज्जा (मिडियम)</span><strong>रु. ५५०</strong></div>
-      <div class="item"><span>चिकेन बर्गर</span><strong>रु. २८०</strong></div>
-      <div class="item"><span>चिकेन बिरयानी</span><strong>रु. ४५०</strong></div>
-      <div class="item"><span>चाउमिन</span><strong>रु. १८०</strong></div>
-      <div class="item"><span>नेवारी खाजा सेट</span><strong>रु. ३५०</strong></div>
+    <p>कोटेश्वर ३२, काठमाडौँ • फोन: ९८४१६३२२३५ • २४ घण्टा डेलिभरी</p>
+    <div class="cta-row">
+      <a class="btn btn-call" href="tel:9841632235">अहिले कल गर्नुहोस्</a>
+      <a class="btn btn-wa" href="https://wa.me/9779841632235?text=नमस्ते%2C%20मलाई%20तात्तातो%20फुड%20बाट%20अर्डर%20गर्नु%20थियो।" target="_blank" rel="noopener">WhatsApp मा अर्डर</a>
     </div>
-  </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>हाम्रो पूरा मेनु</h2>
+      <div class="controls">
+        <input id="searchInput" type="search" placeholder="परिकार खोज्नुहोस् (जस्तै: पिज्जा, खाजा, कम्बो)..." />
+        <button class="chip active" data-cat="all">सबै</button>
+        <button class="chip" data-cat="main">मुख्य परिकार</button>
+        <button class="chip" data-cat="snacks">खाजा र स्न्याक्स</button>
+        <button class="chip" data-cat="combo">कम्बो र केटरिङ</button>
+      </div>
+      <table class="menu-table" id="menuTable">
+        <tbody>
+          <tr data-cat="main"><td>चिकेन काठी रोल <span class="cat-tag">मुख्य</span></td><td>रु. २२०</td></tr>
+          <tr data-cat="main"><td>पिज्जा (मिडियम) <span class="cat-tag">मुख्य</span></td><td>रु. ५५०</td></tr>
+          <tr data-cat="main"><td>चिकेन बर्गर <span class="cat-tag">मुख्य</span></td><td>रु. २८०</td></tr>
+          <tr data-cat="main"><td>चिकेन बिरयानी <span class="cat-tag">मुख्य</span></td><td>रु. ४५०</td></tr>
+          <tr data-cat="snacks"><td>चाउमिन (होल-ह्विट / साधारण) <span class="cat-tag">खाजा</span></td><td>रु. १८०</td></tr>
+          <tr data-cat="snacks"><td>नेवारी खाजा सेट <span class="cat-tag">खाजा</span></td><td>रु. ३५०</td></tr>
+          <tr data-cat="snacks"><td>समोसा (२ पिस) <span class="cat-tag">खाजा</span></td><td>रु. १००</td></tr>
+          <tr data-cat="combo">फ्रोजन बर्गर प्याटी (प्याक) <span class="cat-tag">कम्बो</span></td><td>सम्पर्क गर्नुहोस्</td></tr>
+          <tr data-cat="combo">अफिस / पार्टी कम्बो सेट <span class="cat-tag">कम्बो</span></td><td>रु. ९९०</td></tr>
+          <tr data-cat="combo">बल्क केटरिङ प्याकेज <span class="cat-tag">केटरिङ</span></td><td>अर्डरअनुसार</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>सेवा क्षेत्र र जानकारी</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <strong>डेलिभरी क्षेत्र</strong><br />
+          काठमाडौँ, भक्तपुर र ललितपुर (२४ घण्टा अनलाइन किचन सेवा)
+        </div>
+        <div class="info-box">
+          <strong>अर्डर र सम्पर्क</strong><br />
+          फोन / WhatsApp: ९८४१६३२२३५<br />
+          ईमेल: madhushrestha828@gmail.com
+        </div>
+        <div class="info-box">
+          <strong>थप सेवा</strong><br />
+          ताजा मेनु, फ्रोजन आइटम र समूहगत केटरिङ अर्डर उपलब्ध
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © तात्तातो फुड डेलिभरी सर्भिस (Tattato Food by Madhu) • कोटेश्वर ३२, काठमाडौँ
+  </footer>
+
+  <script>
+    const chips = document.querySelectorAll('.chip');
+    const rows = document.querySelectorAll('#menuTable tbody tr');
+    const searchInput = document.getElementById('searchInput');
+    let activeCat = 'all';
+
+    function filterMenu() {
+      const q = searchInput.value.trim().toLowerCase();
+      rows.forEach((row) => {
+        const cat = row.dataset.cat;
+        const text = row.textContent.toLowerCase();
+        const catMatch = activeCat === 'all' || cat === activeCat;
+        const textMatch = !q || text.includes(q);
+        row.style.display = catMatch && textMatch ? '' : 'none';
+      });
+    }
+
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        chips.forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        activeCat = chip.dataset.cat;
+        filterMenu();
+      });
+    });
+
+    searchInput.addEventListener('input', filterMenu);
+  </script>
 </body>
+</html>
